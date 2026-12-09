@@ -6694,5 +6694,77 @@
     "source_sub": "r/goldenknights",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:15",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "habs",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:16",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "leafs",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:16",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:16",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:17",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:17",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:17",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-09 03:05:18",
+    "action": "BANNED",
+    "username": "AlH2795",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/goldenknights",
+    "actor": "Bot",
+    "note": ""
   }
 ]
