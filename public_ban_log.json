@@ -3958,5 +3958,77 @@
     "source_sub": "r/goldenknights",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:19",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "habs",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:20",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:20",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "goldenknights",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:20",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:20",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:21",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:21",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-18 03:10:21",
+    "action": "BANNED",
+    "username": "Klutzy_Tradition4725",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
