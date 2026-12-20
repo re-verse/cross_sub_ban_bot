@@ -4102,5 +4102,77 @@
     "source_sub": "r/habs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:24",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "leafs",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:24",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:24",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "goldenknights",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:25",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:25",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:25",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:26",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:30:26",
+    "action": "BANNED",
+    "username": "DetroitTigerCats",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
