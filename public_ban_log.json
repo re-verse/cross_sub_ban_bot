@@ -3958,5 +3958,77 @@
     "source_sub": "r/leafs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:25",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "habs",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:26",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:26",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "goldenknights",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:26",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:26",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:27",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:27",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 02:50:28",
+    "action": "BANNED",
+    "username": "Healthy-Inevitable48",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
