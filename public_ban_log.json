@@ -4030,5 +4030,77 @@
     "source_sub": "r/leafs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:38",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "leafs",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:38",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:38",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "goldenknights",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:39",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:39",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:39",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:40",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-20 07:25:40",
+    "action": "BANNED",
+    "username": "YouAndMeToo",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
