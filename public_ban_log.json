@@ -3958,5 +3958,77 @@
     "source_sub": "r/leafs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:37",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "habs",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "goldenknights",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-23 17:45:38",
+    "action": "UNBANNED",
+    "username": "ErnieCF",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
