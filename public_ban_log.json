@@ -3958,5 +3958,77 @@
     "source_sub": "r/leafs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:10",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "habs",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:10",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:11",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "goldenknights",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:11",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:11",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:11",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:12",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2026-12-24 13:05:12",
+    "action": "BANNED",
+    "username": "Pulga_Atomica",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/leafs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
