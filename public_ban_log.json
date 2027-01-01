@@ -3382,5 +3382,77 @@
     "source_sub": "r/habs",
     "actor": "Bot",
     "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:26",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "leafs",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:26",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "winnipegjets",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:26",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "goldenknights",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:27",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "anaheimducks",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:27",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "ottawasenators",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:28",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "xsubpacttest1",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:28",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "xsubpacttest2",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
+  },
+  {
+    "timestamp": "2027-01-01 05:35:28",
+    "action": "BANNED",
+    "username": "_TheYzerplan_",
+    "subreddit": "tampabaylightning",
+    "source_sub": "r/habs",
+    "actor": "Bot",
+    "note": ""
   }
 ]
